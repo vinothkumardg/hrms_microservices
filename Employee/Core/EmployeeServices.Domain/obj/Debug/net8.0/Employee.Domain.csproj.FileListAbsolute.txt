@@ -1,0 +1,11 @@
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\Employee.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\Employee.Domain.AssemblyInfoInputs.cache
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\Employee.Domain.AssemblyInfo.cs
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\Employee.Domain.csproj.CoreCompileInputs.cache
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\bin\Debug\net8.0\Employee.Domain.deps.json
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\bin\Debug\net8.0\Employee.Domain.dll
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\bin\Debug\net8.0\Employee.Domain.pdb
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\Employee.Domain.dll
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\refint\Employee.Domain.dll
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\Employee.Domain.pdb
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Domain\obj\Debug\net8.0\ref\Employee.Domain.dll

@@ -1,0 +1,15 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Auth.Application.Features.Auth.Commands.RegisterUser
+{
+    public class RegisterUserResponse
+    {
+        public bool Success { get; set; }
+        public string Message { get; set; }
+        public Guid UserId { get; set; }
+    }
+}

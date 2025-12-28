@@ -1,0 +1,15 @@
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.Persistence.csproj.AssemblyReference.cache
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.Persistence.AssemblyInfoInputs.cache
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.Persistence.AssemblyInfo.cs
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\bin\Debug\net8.0\Employee.Persistence.deps.json
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\bin\Debug\net8.0\Employee.Persistence.dll
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\bin\Debug\net8.0\Employee.Persistence.pdb
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\bin\Debug\net8.0\Employee.Domain.dll
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\bin\Debug\net8.0\Employee.Domain.pdb
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.910CD937.Up2Date
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.Persistence.dll
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\refint\Employee.Persistence.dll
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\Employee.Persistence.pdb
+C:\Users\vinot\Project\hrms-microservices\employee\src\api\Employee.API\Employee.Persistence\obj\Debug\net8.0\ref\Employee.Persistence.dll
